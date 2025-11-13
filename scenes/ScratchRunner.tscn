@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://cbrsovd6u8btw"]
+
+[ext_resource type="Script" uid="uid://dv0gl24dbulsk" path="res://scenes/ScratchRunner.gd" id="1_ll8gl"]
+
+[node name="ScratchRunner" type="Node"]
+script = ExtResource("1_ll8gl")

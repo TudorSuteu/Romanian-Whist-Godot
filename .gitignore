@@ -1,0 +1,15 @@
+# Godot 4+ specific ignores
+.godot/
+.import/
+
+# Platform cruft
+Thumbs.db
+.DS_Store
+
+# Editors/IDEs
+.vscode/
+.idea/
+
+# Build outputs
+android/
+export/
